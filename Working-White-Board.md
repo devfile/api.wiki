@@ -14,7 +14,8 @@
 ## Questions about the Devfile/Plugin-registry inspiration (and experience)
 
 #### Differences in the Devfile vs Plugin Registry Meta.yaml
-Which option to follow / inspire from ?  
+Which option to follow / inspire from ?
+
 * *Endpoint:*
     - Devfile `dockerImage` component:
         ```
