@@ -1,9 +1,9 @@
 # Working White-Board to lay down / discuss current ideas
  
-## Main idea of the specification:
+## Main idea of the specification
 
 
-## General ideas to discuss:
+## General ideas to discuss
 
 * Distinguish between various types of "components" (== definitions that will enrich the new with new features / new containers):
   - We can probably categorize workspace components in several categories such as: userRuntimes (== devfile dockerImage) , [tasks (cf Codewind IDP)](https://github.com/maysunfaisal/idpbuildtask/blob/master/idp/idp.yaml#L92), externalEnvironments (== devfile kubernetes, openshift, possibly helm, CRDs, vscode .devContainer, .gitPod, etc ...), workspaceContributions (== chePlugin, local vscode extension ?, other types of feature-providing components).
@@ -11,22 +11,23 @@
 
 * Enable overriding a component defined elsewhere with *`kustomize`* ? Especially knowing the it can be used [through its Go API](https://github.com/kubernetes-sigs/kustomize/tree/master/api/krusty)
 
-## Questions about the Devfile/Plugin-registry inspiration (and experience):
+## Questions about the Devfile/Plugin-registry inspiration (and experience)
 
 * Differences in the Devfile vs Plugin Registry Meta.yaml : Which option to follow / inspire from ?  
-  - Endpoint:
-    - Devfile `dockerImage` component:
-```
-attributes  map[string]string
-name        string
-port        int
-```
-    - Plugin Registry meta.yaml:
-```
-attributes  typed with a schema and well-knwon fields
-name        string
-targetPort  int
-public      bool // is included in the attributes in the `dockerImage` case
-```
+    - Endpoint:
+        - Devfile `dockerImage` component:
+        ```
+        attributes  map[string]string
+        name        string
+        port        int
+        ```
 
-  - Command:
+        - Plugin Registry meta.yaml:
+        ```
+        attributes  typed with a schema and well-knwon fields
+        name        string
+        targetPort  int
+        public      bool // is included in the attributes in the `dockerImage` case
+        ```
+
+   - Command:
