@@ -36,3 +36,20 @@ Which option to follow / inspire from ?
         ```
 
 * *Command:*
+
+... To be continued
+
+#### Component name vs alias
+
+- Context
+
+In the devfile history, at some point the mandatory `name` field of a component was removed and replaced with an optional `alias` field. Knowing that, when the `alias` is omitted, the *internal id* of the component is inferred from the component definition according to a component-type-specific logic.
+
+- Problem
+
+Even if it makes the devfile slightly easier to write for an end-user, it can make the implementation of a K8S CustomResource reconciliation logic notably harder, since there is no well-known unique ID for each component. so there is no component key in order to provide component-specific statuses in the overall workspace status.
+
+- Proposed idea 1
+
+It seems that it would probably be better to have a mandatory name, and have it filled automatically through an admission webhook if not provided by the end-user. This way it would be possible to track any change made toa given component later in the lifecycle of a workspace custom resource.
+
