@@ -13,16 +13,17 @@
 
 ## Questions about the Devfile/Plugin-registry inspiration (and experience)
 
-#### Differences in the Devfile vs Plugin Registry Meta.yaml : Which option to follow / inspire from ?  
-- *Endpoint:*
-        - Devfile `dockerImage` component:
+#### Differences in the Devfile vs Plugin Registry Meta.yaml
+Which option to follow / inspire from ?  
+* *Endpoint:*
+    - Devfile `dockerImage` component:
         ```
         attributes  map[string]string
         name        string
         port        int
         ```
 
-        - Plugin Registry meta.yaml:
+    - Plugin Registry meta.yaml:
         ```
         attributes  typed with a schema and well-knwon fields
         name        string
@@ -30,4 +31,4 @@
         public      bool // is included in the attributes in the `dockerImage` case
         ```
 
-- *Command:*
+* *Command:*
