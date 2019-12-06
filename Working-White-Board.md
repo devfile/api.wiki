@@ -35,10 +35,6 @@ Which option to follow / inspire from ?
         public      bool // is included in the attributes in the `dockerImage` case
         ```
 
-* *Command:*
-
-... To be continued
-
 #### Component name vs alias
 
 - Context
@@ -52,4 +48,3 @@ Even if it makes the devfile slightly easier to write for an end-user, it can ma
 - Proposed idea 1
 
 It seems that it would probably be better to have a mandatory name, and have it filled automatically through an admission webhook if not provided by the end-user. This way it would be possible to track any change made toa given component later in the lifecycle of a workspace custom resource.
-
