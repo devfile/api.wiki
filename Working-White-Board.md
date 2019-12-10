@@ -35,6 +35,19 @@ Which option to follow / inspire from ?
         public      bool // is included in the attributes in the `dockerImage` case
         ```
 
+#### Several containers in plugin meta.yaml ?
+
+We seems to have some inconsistency in the model:
+
+- A Che plugin component may have several containers
+- In each container it can contribute to workspace commands by defining a command that will execute in the given container
+- Top-level command actions reference a give, component, without specifying which component container it targets => we assume top-level actions will execute in the first container of a Che plugin container.
+
+=>
+
+- Should we keep several containers in the meta.yaml ?
+- We might have 1 container and several initContainers. Then extract the `Commands` from the `Container` object.
+
 #### Component name vs alias
 
 - Context
