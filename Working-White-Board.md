@@ -35,6 +35,13 @@ Which option to follow / inspire from ?
         public      bool // is included in the attributes in the `dockerImage` case
         ```
 
+#### Command / Actions / Plugin commands ?
+
+- At the top-leve of the devfile, a `Command` is a list of actions.
+- In the Che plugin meta.yaml definition, commands contributed by a plugin indeed seem to correspond to what `Actions` at the top-level.
+
+We might want to fix this inconsistency, especially if to define triggers (or lifecycle ?), that can execute several commands sequentially on a given event.
+
 #### Several containers in plugin meta.yaml ?
 
 We seems to have some inconsistency in the model:
